@@ -191,10 +191,16 @@ def typed(screen: str) -> str:
 def halted(plain: str) -> str:
     """Why the agent CLI stopped the conversation itself, or "". Its safeguards can pause a session ("Session paused
     ... flagged this session ... Switch to <model> / Edit prompt and retry"); that screen keeps redrawing, so it read
-    as recent activity and auto waited on it for good (a clean protein-ligand run). Only a person can choose there."""
-    if "Session paused" not in plain and "safeguards flagged" not in plain:
+    as recent activity and auto waited on it for good (a clean protein-ligand run). Only a person can choose there.
+    With model switching on, which is how chat starts Claude Code, the CLI says the same thing and then answers with
+    the other model ("... Opus 5 is answering instead"): nothing paused, the conversation goes on, and so does auto
+    (H2380 was ended "stuck" here while the agent kept working)."""
+    flat = " ".join(plain.split())                       # the pane wraps the notice anywhere
+    if "Session paused" not in flat and "safeguards flagged" not in flat:
         return ""
-    tag = re.search(r"Details:\s*`?\[?([\w-]+)\]?`?", plain)
+    if "Session paused" not in flat and "answering instead" in flat:
+        return ""
+    tag = re.search(r"Details:\s*`?\[?([\w-]+)\]?`?", flat)
     return "its safeguards paused the session" + (f" [{tag.group(1)}]" if tag else "")
 
 

@@ -56,6 +56,30 @@ def test_auto_ends_stuck_when_the_agent_cli_pauses_the_session():
     assert what == "done" and why.startswith("stuck at NEW: the agent CLI paused") and "a person decides" in why
 
 
+
+def test_auto_goes_on_when_the_agent_cli_switched_models_itself():
+    """chat starts Claude Code with switchModelsOnFlag: a flagged message is answered by the other model and the
+    conversation goes on. That notice must not end auto as stuck (H2380 at NEW, the agent still working)."""
+    from residudes import auto
+    from residudes.dossier import Dossier
+    screen = """  Opus 5.5's safeguards flagged this session. You may be seeing this for the first time: Opus 5.5 is more
+  capable and has stronger safeguards as a result, which can sometimes flag biology-research-adjacent work. We're
+  improving these safeguards to reduce the amount of incorrectly flagged messages. Opus 5 is
+  answering instead, or you can edit and retry with Opus 5.5. Send feedback with /feedback or learn more
+  Details: `[bio]`
+  ⎿  Tip: change model switching in /config
+● Picking up where that stopped
+✶ Misting… (2m 45s · ↓ 8.2k tokens)
+❯
+  ⚠ switched to Opus 5 after a flagged message · /model
+  ⏵⏵ auto mode on (shift+tab to cycle) · esc to interrupt"""
+    assert auto.halted(screen) == ""
+    p = {"busy": True, "dialog": False, "typed": "", "quiet": 0.5, "ready": True, "halted": auto.halted(screen)}
+    assert auto.decide(Dossier(target="T1234", stage="NEW"), p) == ("wait", "the agent is working")
+    # the pause screen itself, wrapped mid-phrase, still ends auto for a person
+    assert auto.halted("  Session paused\n  Opus 5.5's safeguards\n  flagged this session.\n  Details: `[bio]`") \
+        == "its safeguards paused the session [bio]"
+
 def test_auto_tells_typing_from_a_suggestion():
     """Claude Code draws its suggested prompt grey after the ❯; what a person types is in the normal colour."""
     from residudes import auto
