@@ -230,10 +230,15 @@ def test_a_session_is_given_this_machine_s_images(tmp_path, monkeypatch):
                                "RESIDUDES_QA_IMAGE": str(images / "residudes-qa.sif")}
     (images / "residudes-qa-cu130.sif").write_text("")            # the GPU one when it is there
     assert cfg.image_env()["RESIDUDES_QA_IMAGE"] == str(images / "residudes-qa-cu130.sif")
-    env = chat._agent_env(cfg)
-    assert f"RESIDUDES_ENGINE_IMAGES={images}" in env
+    monkeypatch.delenv("RESIDUDES_ENGINE_IMAGES", raising=False)
+    assert f"RESIDUDES_ENGINE_IMAGES={images}" in chat._agent_env(cfg)
+    # and what the caller exported is passed on, not taken as already arrived: tmux gives the pane the server's
+    # environment, so skipping these left exactly the caller who had exported them with a session that had none
     monkeypatch.setitem(os.environ, "RESIDUDES_ENGINE_IMAGES", "/elsewhere/images")
-    assert f"RESIDUDES_ENGINE_IMAGES={images}" not in chat._agent_env(cfg)   # a person's own choice stands
+    env = chat._agent_env(cfg)
+    assert "RESIDUDES_ENGINE_IMAGES=/elsewhere/images" in env and f"RESIDUDES_ENGINE_IMAGES={images}" not in env
+    monkeypatch.setitem(os.environ, "RESIDUDES_QA_IMAGE", "/elsewhere/qa.sif")
+    assert "RESIDUDES_QA_IMAGE=/elsewhere/qa.sif" in chat._agent_env(Config(work_root=str(tmp_path / "w")))
 
 
 def test_a_session_gets_the_campaign_rules_where_it_runs(tmp_path):

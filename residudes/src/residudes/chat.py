@@ -356,9 +356,13 @@ def _agent_env(cfg: Config) -> list[str]:
            # started from an editor's terminal, the agent CLI would attach to that editor and take its connection away
            # from the person's own session ("Visual Studio Code switched to another Claude Code session")
            "CLAUDE_CODE_AUTO_CONNECT_IDE=false"]
-    # the images, when this machine runs on them: tmux gives a new pane the server's environment, not the
-    # environment of whoever typed `residudes chat`, so an exported RESIDUDES_ENGINE_IMAGES does not arrive
-    out += [f"{k}={v}" for k, v in cfg.image_env().items() if not os.environ.get(k)]
+    # The images, where this machine runs on them. tmux gives a new pane the server's environment, not the
+    # environment of whoever typed `residudes chat`, so the route has to be passed on explicitly - what the caller
+    # exported if they did (their machine, their choice), else what the config names. Skipping the ones already in
+    # the environment leaves exactly the caller who has them with a session that has none.
+    images = cfg.image_env()
+    out += [f"{k}={os.environ.get(k) or images[k]}" for k in ("RESIDUDES_ENGINE_IMAGES", "RESIDUDES_QA_IMAGE")
+            if os.environ.get(k) or images.get(k)]
     return out + ([f"RESIDUDES_CONFIG={cfg.path}"] if getattr(cfg, "path", None) else [])
 
 

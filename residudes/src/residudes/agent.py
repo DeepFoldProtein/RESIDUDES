@@ -106,7 +106,9 @@ async def _step(d: Dossier, cfg: Config, budget: float, max_turns: int, model: s
         env={"PATH": os.pathsep.join(bins + [os.environ.get("PATH", "")]),
              "RESIDUDES_CONFIG": cfg.path, "RESIDUDES_ACTOR": "agent",
              "CLAUDE_CODE_AUTO_CONNECT_IDE": "false",           # never the person's editor: see chat._agent_env
-             **{k: v for k, v in cfg.image_env().items() if not os.environ.get(k)}},   # the images, if that is the route
+             # the images, where that is the route: this step's own environment first, then the config
+             **{k: os.environ.get(k) or cfg.image_env()[k] for k in ("RESIDUDES_ENGINE_IMAGES", "RESIDUDES_QA_IMAGE")
+                if os.environ.get(k) or cfg.image_env().get(k)}},
     )
     result: dict = {}
     with open(log, "w", buffering=1) as fh:            # line-buffered: tail -f works
