@@ -6,6 +6,10 @@ images/
 
 .ctx-residudes-qa*/
 
+# `residudes setup` offers ./work_root in the directory it was run from, which after a fresh clone is this one:
+# dossiers, MSAs, engine outputs and reports, none of it this repository's
+work_root/
+
 # site files describe one machine; only the template is shared
 residudes-engine/sites/*.toml
 !residudes-engine/sites/*.example.toml
