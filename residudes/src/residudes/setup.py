@@ -20,7 +20,7 @@ import sys
 from pathlib import Path
 
 from residudes import catalog, resources
-from residudes.config import RESIDUDES_DIR, Config, config_path, load, save
+from residudes.config import REPO_DIR, RESIDUDES_DIR, Config, config_path, load, save
 
 SKILLS = RESIDUDES_DIR / "skills"
 
@@ -225,7 +225,6 @@ DB_QUESTIONS = [
     ("foldseek_db", "foldseek PDB (structure search)"),
     ("foldseek_pdb_2026", "a newer foldseek PDB, if this machine has one"),
     ("campaign", "an existing campaign tree (targets, analysis, esm)"),
-    ("containers", "a directory of .sif containers (OpenStructure)"),
     ("sabdab", "SAbDab (antibody structures)"),
 ]
 
@@ -266,6 +265,12 @@ def run_setup(cfg_path: str | None, yes: bool, as_json: bool, project: str | Non
     cfg.work_root = _ask("   where should target dossiers live (work_root)", suggested, yes)
     cfg.targets_root = _ask("   existing predictions tree (residudes-engine layout), empty if none", cfg.targets_root
                             or "", yes)
+    # On an install that builds no venvs the images are the runtime, and the engine and the QA launcher take them
+    # from the environment: recorded here, every conversation and agent step is given them (H2380 lost them on a
+    # restart and read `residudes-engine doctor`'s "venv missing" as "nothing can predict here").
+    cfg.images = _ask("   .sif images, empty to use <repo>/images (containers/verify.sh --pull writes it)",
+                      cfg.images or (str(cfg.image_dir) if cfg.image_dir and cfg.image_dir != REPO_DIR / "images"
+                                     else ""), yes)
     cfg.agent_usd_per_step = float(_ask("   agent budget per step (USD)", str(cfg.agent_usd_per_step), yes))
     cfg.gpu_hours_per_target = float(_ask("   GPU hours per target before asking", str(cfg.gpu_hours_per_target), yes))
     if not p.exists() or _confirm(f"   overwrite {p}?", yes):

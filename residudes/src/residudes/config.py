@@ -20,6 +20,7 @@ class Config:
     targets_root: str = ""                                  # existing predictions tree (residudes-engine layout), e.g. casp17/targets
     residudes_engine: str = str(REPO_DIR / "residudes-engine")
     residudes_qa: str = str(REPO_DIR / "residudes-qa")
+    images: str = ""                                        # .sif images; empty = <repo>/images if it holds them
     gpu_hours_per_target: float = 400.0
     agent_usd_per_step: float = 2.0
     agent_max_turns: int = 60
@@ -31,6 +32,31 @@ class Config:
     @property
     def targets_dir(self) -> Path:
         return Path(self.work_root) / "targets"
+
+    @property
+    def image_dir(self) -> Path | None:
+        """Where this machine's .sif images are, or None.
+
+        The published images are the whole runtime for an install that builds no venvs, and the engine and the QA
+        launcher take them from the environment (RESIDUDES_ENGINE_IMAGES, RESIDUDES_QA_IMAGE). Nothing recorded
+        where they were, so only the shell that happened to export them could use them: H2380's first conversation
+        carried `RESIDUDES_ENGINE_IMAGES=...` on each command by hand, and the one that replaced it read
+        `residudes-engine doctor`'s "venv ✗", concluded no predictor could run, and pointed the site file at
+        another checkout's venvs - with eight images sitting in this one.
+        """
+        named = Path(self.images) if self.images else REPO_DIR / "images"
+        return named if (named / "residudes-engine-jax.sif").is_file() else None
+
+    def image_env(self) -> dict:
+        """RESIDUDES_ENGINE_IMAGES and RESIDUDES_QA_IMAGE for this machine's images, as far as they are there."""
+        d = self.image_dir
+        if not d:
+            return {}
+        out = {"RESIDUDES_ENGINE_IMAGES": str(d)}
+        qa = next((d / n for n in ("residudes-qa-cu130.sif", "residudes-qa.sif") if (d / n).is_file()), None)
+        if qa:                                              # cu130 first: the CPU-only one cannot score on a GPU
+            out["RESIDUDES_QA_IMAGE"] = str(qa)
+        return out
 
 
 
@@ -53,7 +79,7 @@ def load(explicit: str | None = None) -> Config:
     for old, new in (("foldmux", "residudes_engine"),):   # the key this one was called in 2026
         if old in paths and new not in paths:
             paths[new] = paths[old]
-    for k in ("work_root", "targets_root", "residudes_engine", "residudes_qa"):
+    for k in ("work_root", "targets_root", "residudes_engine", "residudes_qa", "images"):
         if k in paths:
             setattr(cfg, k, str(paths[k]))
     cfg.gpu_hours_per_target = float(budget.get("gpu_hours_per_target", cfg.gpu_hours_per_target))
@@ -77,6 +103,7 @@ def save(cfg: Config, path: Path) -> None:
         f"targets_root = {_q(cfg.targets_root)}  # existing predictions (residudes-engine layout), may be empty",
         f"residudes_engine = {_q(cfg.residudes_engine)}",
         f"residudes_qa = {_q(cfg.residudes_qa)}",
+        f"images = {_q(cfg.images)}          # .sif images (containers/verify.sh --pull writes <repo>/images); empty = <repo>/images",
         "",
         "[budget]",
         f"gpu_hours_per_target = {cfg.gpu_hours_per_target}",

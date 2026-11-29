@@ -177,6 +177,10 @@ clusters and plots the pool. Both sit next to this folder in the RESIDUDES repo.
   person should see that does not stop you, write `FYI: ...` and carry on.
 - **Heavy compute** goes through `sbatch` or the pueue queues that residudes-engine knows, never on the login node. Submit
   long jobs, record them with `run-record`, and end the step; the next step picks up when they finish.
+- **The runtime is what this machine was installed with.** When `RESIDUDES_ENGINE_IMAGES` is set - it is, whenever
+  `[paths] images` names this machine's `.sif` images - the engine builds inputs, MSAs and predictions in those
+  images, and `residudes-engine doctor` reporting `venv ✗` means the host route was never built, not that nothing
+  here can predict. Never point a site file at another checkout's environments: say what is missing instead.
 - **Reading about the target is part of the work, not a detour.** Use the harness's web search and fetch, and the
   Europe PMC, RCSB and UniProt REST endpoints, which answer from this cluster (`residudes-intake` has the calls). The
   team's own PDFs per target are under `target_notes/<T>/papers/`. Record each claim with its source. If the harness

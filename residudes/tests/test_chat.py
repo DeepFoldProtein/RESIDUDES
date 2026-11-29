@@ -214,6 +214,28 @@ def test_a_session_runs_the_campaign_s_model():
         assert "claude-opus-5-5" not in by_cli[cli]("hi", "claude-opus-5-5")
 
 
+def test_a_session_is_given_this_machine_s_images(tmp_path, monkeypatch):
+    """The images are the whole runtime where no venv was built, and the engine reads them from the environment.
+    tmux gives a new pane the server's environment, not the one `residudes chat` was typed in, so H2380's restarted
+    conversation had none: it read `doctor`'s "venv missing" and pointed the site file at another checkout."""
+    import os
+    from residudes.config import Config
+    images = tmp_path / "images"
+    images.mkdir()
+    cfg = Config(work_root=str(tmp_path / "w"), images=str(images))
+    assert cfg.image_dir is None and cfg.image_env() == {}        # a directory without them is not the route
+    (images / "residudes-engine-jax.sif").write_text("")
+    (images / "residudes-qa.sif").write_text("")
+    assert cfg.image_env() == {"RESIDUDES_ENGINE_IMAGES": str(images),
+                               "RESIDUDES_QA_IMAGE": str(images / "residudes-qa.sif")}
+    (images / "residudes-qa-cu130.sif").write_text("")            # the GPU one when it is there
+    assert cfg.image_env()["RESIDUDES_QA_IMAGE"] == str(images / "residudes-qa-cu130.sif")
+    env = chat._agent_env(cfg)
+    assert f"RESIDUDES_ENGINE_IMAGES={images}" in env
+    monkeypatch.setitem(os.environ, "RESIDUDES_ENGINE_IMAGES", "/elsewhere/images")
+    assert f"RESIDUDES_ENGINE_IMAGES={images}" not in chat._agent_env(cfg)   # a person's own choice stands
+
+
 def test_a_session_gets_the_campaign_rules_where_it_runs(tmp_path):
     """A conversation starts in the dossier directory, where the checkout's AGENTS.md is out of scope and an import
     of it is a question whose default answer is no: H2380 ran on the repository's one-page summary instead."""
