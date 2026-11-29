@@ -188,20 +188,43 @@ def typed(screen: str) -> str:
     return "" if _DIM.search(lead) else _ESC.sub("", after).strip(" \u00a0")
 
 
+def _tag(flat: str) -> str:
+    m = re.search(r"Details:\s*`?\[?([\w-]+)\]?`?", flat)
+    return f" [{m.group(1)}]" if m else ""
+
+
 def halted(plain: str) -> str:
-    """Why the agent CLI stopped the conversation itself, or "". Its safeguards can pause a session ("Session paused
-    ... flagged this session ... Switch to <model> / Edit prompt and retry"); that screen keeps redrawing, so it read
-    as recent activity and auto waited on it for good (a clean protein-ligand run). Only a person can choose there.
-    With model switching on, which is how chat starts Claude Code, the CLI says the same thing and then answers with
-    the other model ("... Opus 5 is answering instead"): nothing paused, the conversation goes on, and so does auto
-    (H2380 was ended "stuck" here while the agent kept working)."""
+    """Why the agent CLI stopped the conversation itself, or "".
+
+    Three screens say a model's safeguards flagged something and they mean three different things. Only the first
+    stops auto:
+
+    - the dialog ("Session paused ... flagged this session ... 1. Switch to <model>  2. Edit prompt and retry"):
+      nothing moves until someone picks, and a typed line goes nowhere, so auto is done. It keeps redrawing, which
+      read as recent activity, and auto waited on it for good (a clean protein-ligand run).
+    - the same notice followed by "... Opus 5 is answering instead": model switching is on, which is how chat
+      starts Claude Code, so the conversation already carried on - and H2380 was ended "stuck at NEW" here while
+      the agent kept working.
+    - an API error on one message ("Opus 5's safeguards flagged this message ... Claude Code can't respond to this
+      message with Opus 5. Double press esc to edit your last message, or try a different model"), which is what
+      arrives when the fallback model is already in use and there is nothing left to switch to. That turn is lost,
+      but the input line is free and the next ask can still be answered, so auto asks again and its own guard ends
+      the run if the asks get nowhere. H2380 was ended at PLAN_REVIEW on this screen, its checkpoint just closed.
+    """
     flat = " ".join(plain.split())                       # the pane wraps the notice anywhere
-    if "Session paused" not in flat and "safeguards flagged" not in flat:
+    return "its safeguards paused the session" + _tag(flat) if "Session paused" in flat else ""
+
+
+def flagged(plain: str) -> str:
+    """A model's safeguards refusing one message with the conversation still open, or "" - the third screen in
+    halted(). Not a reason to stop, and the reason the ask before it recorded nothing."""
+    flat = " ".join(plain.split())
+    if "Session paused" in flat or "answering instead" in flat:
         return ""
-    if "Session paused" not in flat and "answering instead" in flat:
+    if not re.search(r"flagged this message|can't respond to this message", flat):
         return ""
-    tag = re.search(r"Details:\s*`?\[?([\w-]+)\]?`?", flat)
-    return "its safeguards paused the session" + (f" [{tag.group(1)}]" if tag else "")
+    return ("the model's safeguards refused an ask" + _tag(flat)
+            + "; a person can rephrase it in the window or change model with /model")
 
 
 def refused(plain: str) -> str:
@@ -236,6 +259,7 @@ def pane(target: str) -> dict:
             "ready": "❯" in plain,
             "halted": halted(plain),
             "refused": refused(plain),
+            "flagged": flagged(plain),
             "typed": typed(screen),
             "quiet": time.time() - int(act) if act.isdigit() else 0.0}
 
@@ -343,10 +367,12 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
         else:
             p = pane(target)
             what, why = decide(d, p, quiet)
-            if p.get("refused") and p["refused"] != refusal:   # its own permission check, not residudes: say so once
-                refusal = p["refused"]
+            hitch = p.get("refused") or p.get("flagged")       # why an ask recorded nothing, said once
+            if hitch and hitch != refusal:
+                refusal = hitch
                 log(refusal)
-                _note(cfg, target, f"auto: {refusal}; the next ask says to run it again")
+                _note(cfg, target, f"auto: {refusal}"
+                      + ("; the next ask says to run it again" if p.get("refused") else "; asking again"))
         if what == "done":
             return finish(why, refusal)
         if what == "ask":

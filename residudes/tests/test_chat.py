@@ -80,6 +80,33 @@ def test_auto_goes_on_when_the_agent_cli_switched_models_itself():
     assert auto.halted("  Session paused\n  Opus 5.5's safeguards\n  flagged this session.\n  Details: `[bio]`") \
         == "its safeguards paused the session [bio]"
 
+def test_auto_goes_on_when_one_ask_was_refused_by_the_model_s_safeguards():
+    """The third "safeguards flagged" screen: an API error on one message, with the fallback model already in use
+    and nothing left to switch to. The conversation is open and the next ask can be answered - H2380 was ended at
+    PLAN_REVIEW on it, its checkpoint just closed and its inputs built."""
+    from residudes import auto
+    from residudes.dossier import Dossier
+    screen = """● API Error: Opus 5's safeguards flagged this message
+  (https://www.anthropic.com/legal/aup). Our intentionally broad safeguards allow us to deliver more capabilities
+  faster, but can sometimes flag legitimate biology tasks. Claude Code can't respond to
+  this message with Opus 5.
+  Double press esc to edit your last message, or try a different model with /model.
+  Details: `[bio]`
+❯
+  ⚠ switched to Opus 5 after a flagged message · /model
+  ⏵⏵ auto mode on (shift+tab to cycle)"""
+    assert auto.halted(screen) == ""                                     # not the dialog: nobody has to answer it
+    assert auto.flagged(screen).startswith("the model's safeguards refused an ask [bio]")
+    assert "change model with /model" in auto.flagged(screen)            # what a person can do, if they are there
+    p = {"busy": False, "dialog": False, "typed": "", "quiet": 120.0, "ready": True, "halted": auto.halted(screen),
+         "flagged": auto.flagged(screen)}
+    what, text = auto.decide(Dossier(target="H2380", stage="PLAN_REVIEW"), p)
+    assert what == "ask" and text.startswith("[auto] Next step for H2380 (PLAN_REVIEW)")
+    paused = "  Session paused\n  Opus 5.5's safeguards flagged this session.\n  Details: `[bio]`"
+    assert auto.flagged(paused) == "" and auto.halted(paused)            # the dialog is still a person's
+    assert auto.flagged("● Picking up where that stopped\n❯") == ""
+
+
 def test_auto_tells_typing_from_a_suggestion():
     """Claude Code draws its suggested prompt grey after the ❯; what a person types is in the normal colour."""
     from residudes import auto
