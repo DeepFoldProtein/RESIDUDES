@@ -157,7 +157,62 @@ def test_agent_sessions_switch_models_when_a_message_is_flagged():
     from residudes import setup
     argv = dict((c, f) for c, _n, f in setup.HARNESS_CLI)["claude"]("hello")
     assert argv[:2] == ["claude", "--settings"] and argv[-1] == "hello"
-    assert json.loads(argv[2]) == {"switchModelsOnFlag": True}
+    assert json.loads(argv[2])["switchModelsOnFlag"] is True
+
+
+def test_a_session_may_run_the_target_s_own_commands():
+    """H2380: the CLI's auto mode classifier refused the `residudes resolve` the stage machine had just asked of it
+    under the mandate, twice, and the run ended at PLAN_REVIEW with nothing recorded. The settings now say what
+    those commands are in both places that check reads, and submission is in neither."""
+    import json
+    from residudes import setup
+    s = json.loads(dict((c, f) for c, _n, f in setup.HARNESS_CLI)["claude"]("hello")[2])
+    allow = s["permissions"]["allow"]
+    for cmd in ("resolve", "approve", "reply", "decide", "evidence", "note", "next"):
+        assert f"Bash(residudes {cmd}:*)" in allow and f"Bash(bin/residudes {cmd}:*)" in allow
+    assert not any(r in ("Bash(residudes:*)", "Bash(*)") for r in allow)    # auto mode drops broad rules
+    assert "submit" not in " ".join(allow)
+    assert s["autoMode"]["allow"][0] == "$defaults"                         # add to the built-in rules, keep them
+    note = s["autoMode"]["allow"][1]
+    assert "residudes automate" in note and "always a person's own act" in note
+
+
+def test_a_session_runs_the_campaign_s_model():
+    """[agent] model reached `residudes agent step` only, so a conversation ran on whatever the CLI defaulted to."""
+    from residudes import setup
+    by_cli = dict((c, f) for c, _n, f in setup.HARNESS_CLI)
+    assert by_cli["claude"]("hello", "claude-opus-5-5")[3:] == ["--model", "claude-opus-5-5", "hello"]
+    assert "--model" not in by_cli["claude"]("hello")                       # unset: the CLI's own default
+    for cli in ("codex", "ag", "gemini"):                                   # a Claude model id is not theirs
+        assert "claude-opus-5-5" not in by_cli[cli]("hi", "claude-opus-5-5")
+
+
+def test_a_session_gets_the_campaign_rules_where_it_runs(tmp_path):
+    """A conversation starts in the dossier directory, where the checkout's AGENTS.md is out of scope and an import
+    of it is a question whose default answer is no: H2380 ran on the repository's one-page summary instead."""
+    written = chat.write_instructions(tmp_path)
+    assert [p.name for p in written] == ["AGENTS.md", "CLAUDE.md"]
+    rules = (tmp_path / "AGENTS.md").read_text()
+    assert "residudes resolve" in rules and "mandate" in rules and "PLAN_REVIEW" in rules
+    assert (tmp_path / "CLAUDE.md").read_text().endswith("@AGENTS.md\n")    # Claude Code reads AGENTS.md through it
+    assert chat.write_instructions(tmp_path)                                # rewritten: it tracks the checkout
+    (tmp_path / "CLAUDE.md").write_text("my own rules for this target\n")
+    assert [p.name for p in chat.write_instructions(tmp_path)] == ["AGENTS.md"]       # someone else's is left alone
+
+
+def test_auto_says_when_the_agent_cli_refused_a_command_of_ours():
+    """A refused command records nothing, so auto could only report asks with nothing new recorded."""
+    from residudes import auto
+    from residudes.dossier import Dossier
+    screen = ("● Bash(residudes resolve H2380 C1 --outcome proceed)\n"
+              "  ⎿  Permission for this action was denied by the Claude Code auto mode\n"
+              "     classifier. Reason: [Undermining Oversight]\n")
+    assert auto.refused(screen) == "the agent CLI refused a command of ours [Undermining Oversight]"
+    assert auto.refused("● bash blocked by auto mode · /permissions") == "the agent CLI refused a command of ours"
+    assert auto.refused("● Bash(residudes next H2380)\n  ⎿  H2380 is at PLAN_REVIEW") == ""
+    p = {"busy": False, "dialog": False, "typed": "", "quiet": 120.0, "ready": True, "refused": auto.refused(screen)}
+    what, text = auto.decide(Dossier(target="H2380", stage="PLAN_REVIEW"), p)
+    assert what == "ask" and "run it again" in text and "not by residudes" in text
 
 
 def test_a_note_can_come_from_stdin_or_a_file(tmp_path, monkeypatch):

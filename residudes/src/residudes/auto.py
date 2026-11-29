@@ -204,6 +204,25 @@ def halted(plain: str) -> str:
     return "its safeguards paused the session" + (f" [{tag.group(1)}]" if tag else "")
 
 
+def refused(plain: str) -> str:
+    """The agent CLI's own permission check refusing a command of ours, or "".
+
+    A command the harness refuses records nothing, so the driver sees asks with nothing new in the dossier and
+    finishes "stuck at PLAN_REVIEW: 6 asks there, the last 5 with nothing new recorded" - true, and no use to
+    whoever reads it. H2380's `residudes resolve ... --outcome proceed`, the step the stage machine had just asked
+    of it under the mandate, was refused twice by Claude Code's auto mode. Naming it puts the cause in auto.log, in
+    the dossier and in the reason auto finishes with, and the ask that follows tells the agent to run it again -
+    these commands are pre-authorised now (setup.CLAUDE_SETTINGS), and the instructions carry the mandate.
+    """
+    flat = " ".join(plain.split())
+    seen = re.search(r"blocked by auto mode|denied by the Claude Code auto mode classifier"
+                     r"|ermission for this action was denied", flat)
+    if not seen:
+        return ""
+    tag = re.search(r"(?:Auto mode|Reason):\s*\[([\w /-]+)\]", flat)
+    return "the agent CLI refused a command of ours" + (f" [{tag.group(1)}]" if tag else "")
+
+
 def pane(target: str) -> dict:
     """The conversation as the driver needs it: busy, a dialog open, typed text, seconds since any output."""
     where = chat.agent_pane(target)
@@ -216,11 +235,12 @@ def pane(target: str) -> dict:
             # lands in whatever comes up first (a clean run's first ask went in ahead of the trust-this-folder prompt)
             "ready": "❯" in plain,
             "halted": halted(plain),
+            "refused": refused(plain),
             "typed": typed(screen),
             "quiet": time.time() - int(act) if act.isdigit() else 0.0}
 
 
-def ask_text(d: Dossier) -> str:
+def ask_text(d: Dossier, refusal: str = "") -> str:
     from residudes.daemon import _needs_human
     goal, skill = d.next_step()
     open_question = _needs_human(d)
@@ -229,7 +249,11 @@ def ask_text(d: Dossier) -> str:
             + f"Next step for {d.target} ({d.stage}): {goal}" + (f" Follow the {skill} skill." if skill else "")
             + " Auto is on: it runs to PACKAGED and nobody answers in between, so decide what is open yourself -"
             + " the option the evidence favours, or the conservative one when it cannot separate them -"
-            + " record why in the dossier, and carry on; do not write NEEDS HUMAN.")
+            + " record why in the dossier, and carry on; do not write NEEDS HUMAN."
+            + (" A command of yours was refused by this CLI's own permission check, not by residudes: the"
+               " `residudes` commands that record a decision on this target are allowed here, so run it again."
+               " If it is refused a second time, record the refusal and what it blocked with `residudes note`"
+               " and take the step that does not need it." if refusal else ""))
     return " ".join(text.split())                        # one line: a newline would send it early
 
 
@@ -251,7 +275,7 @@ def decide(d: Dossier, p: dict, quiet: float = QUIET) -> tuple[str, str]:
         return "wait", "someone is typing"
     if p["quiet"] < quiet:
         return "wait", "recent activity"
-    return "ask", ask_text(d)
+    return "ask", ask_text(d, p.get("refused", ""))
 
 
 def status(cfg: Config, target: str) -> str:
@@ -279,7 +303,9 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
     from residudes.daemon import WAITS_FOR_JOBS, _waiting_on_jobs
     log = lambda s: print(time.strftime("%H:%M:%S"), target, s, flush=True)   # noqa: E731
 
-    def finish(why: str) -> int:
+    def finish(why: str, refusal: str = "") -> int:
+        if refusal and "stuck" in why:                    # what the asks ran into, not just that they got nowhere
+            why = f"{why}; {refusal}"
         st = _state(cfg, target)
         _write(cfg, target, done=why, granted=bool(st.get("granted")))
         _flag(target, False)
@@ -291,6 +317,7 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
     time.sleep(2)                                         # let `start` write the record this process checks
     st = running(cfg, target) or {}
     asked_at, entries, idle, asks, missing, said = st.get("asked"), None, 0, 0, 0, ""
+    refusal = ""
     if asked_at:
         entries, asks = len(Dossier.load(cfg.targets_dir, target).log), 1
     while True:
@@ -314,14 +341,20 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
         if d.stage in WAITS_FOR_JOBS and _waiting_on_jobs(cfg, target):
             what, why = "wait", "jobs running"
         else:
-            what, why = decide(d, pane(target), quiet)
+            p = pane(target)
+            what, why = decide(d, p, quiet)
+            if p.get("refused") and p["refused"] != refusal:   # its own permission check, not residudes: say so once
+                refusal = p["refused"]
+                log(refusal)
+                _note(cfg, target, f"auto: {refusal}; the next ask says to run it again")
         if what == "done":
-            return finish(why)
+            return finish(why, refusal)
         if what == "ask":
             mine = sum(1 for x in d.log[entries or 0:] if x["actor"] not in ("residudes",)) if entries is not None else 1
             idle = idle + 1 if asked_at == d.stage and not mine else 0
             if idle >= max_idle or asks >= max_asks:
-                return finish(f"stuck at {d.stage}: {asks} asks there, the last {idle} with nothing new recorded")
+                return finish(f"stuck at {d.stage}: {asks} asks there, the last {idle} with nothing new recorded",
+                              refusal)
             chat.send(target, why)
             asked_at, entries, asks = d.stage, len(d.log), asks + 1
             log(f"asked for the next step at {d.stage}")

@@ -283,6 +283,39 @@ def write_mcp_config(ddir: Path) -> Path | None:
     return path
 
 
+INSTRUCTION_HEADER = "<!-- written by `residudes chat` from {src}; edit it there, not here -->"
+
+
+def write_instructions(ddir: Path) -> list[Path]:
+    """The campaign's rules, in the directory the conversation runs in.
+
+    A conversation starts in its target's dossier directory, so the instruction files a harness loads are whichever
+    ones stand above it: for a dossier inside the checkout, the repository's own one-page summary; for a dossier
+    anywhere else, none. The rules that describe the stage machine, the mandate and what to record are
+    `residudes/AGENTS.md`, and they were reaching neither. Claude Code's auto mode classifier reads the same files
+    the session loads, so a conversation without them is both less able and more likely to have a step of its own
+    refused - H2380 was told "do not run `residudes approve` or `residudes resolve`" by the summary and had the
+    resolve the stage machine asked of it blocked as undermining oversight.
+
+    Copied, not imported: an import pointing outside the working directory is a question Claude Code asks before it
+    loads anything, and its default answer is no. Rewritten whenever a window opens, so it tracks the checkout; a
+    file someone else put there is left alone.
+    """
+    from residudes.config import RESIDUDES_DIR
+    src = RESIDUDES_DIR / "AGENTS.md"
+    if not src.is_file():
+        return []
+    head = INSTRUCTION_HEADER.format(src=src)
+    out = []
+    for path, text in ((Path(ddir) / "AGENTS.md", head + "\n\n" + src.read_text()),
+                       (Path(ddir) / "CLAUDE.md", head + "\n@AGENTS.md\n")):
+        if path.exists() and not path.read_text(errors="replace").startswith("<!-- written by `residudes chat`"):
+            continue                                   # someone wrote their own rules for this target
+        path.write_text(text)
+        out.append(path)
+    return out
+
+
 def ensure(cfg: Config, target: str, harness: str | None = None) -> bool:
     """The target's window, opened if it is not there. One window per target: the agent that works
     on it and the conversation a person joins are the same agent, with the same context."""
@@ -296,7 +329,8 @@ def ensure(cfg: Config, target: str, harness: str | None = None) -> bool:
         return False
     _cmd, _name, argv = found
     write_mcp_config(ddir)
-    cmdline = argv(BRIEF.format(target=target, ddir=ddir))
+    write_instructions(ddir)
+    cmdline = argv(BRIEF.format(target=target, ddir=ddir), cfg.model)
     # `env` in front, not tmux's -e: tmux replaces PATH with the PATH of the client that creates the session, so a
     # PATH given with -e never reaches the agent (measured: RESIDUDES_* arrived, PATH did not)
     cmdline = ["env", "-u", "CLAUDE_CODE_SSE_PORT", *_agent_env(cfg), *cmdline]

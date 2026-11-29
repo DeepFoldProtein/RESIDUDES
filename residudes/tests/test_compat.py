@@ -66,12 +66,18 @@ def test_claude_md_imports_agents_md():
 
 
 def test_claude_code_settings_keep_the_session_an_agent():
+    from residudes.setup import AGENT_COMMANDS
     s = json.loads((ROOT / ".claude" / "settings.json").read_text())
     assert s["env"]["RESIDUDES_ACTOR"] == "agent"
     # No static deny of approve/resolve: it cannot know a target's mandate, and under the default (full
     # automation) approving and resolving is the agent's job. Without a mandate the CLI refuses them itself.
     deny = " ".join(s["permissions"].get("deny", []))
     assert "residudes approve" not in deny and "residudes resolve" not in deny
+    # They are allowed instead, here as in the settings `residudes chat` passes the CLI itself: left to judge a
+    # mandated `residudes resolve` on its own, auto mode's classifier refused it (H2380).
+    allow = s["permissions"]["allow"]
+    for cmd in AGENT_COMMANDS:
+        assert f"Bash(residudes {cmd}:*)" in allow, f"{cmd} is not allowed in .claude/settings.json"
 
 
 def test_sdk_runner_uses_agents_md():
@@ -104,6 +110,12 @@ def test_root_agents_md_points_to_residudes():
     text = (REPO / "AGENTS.md").read_text()
     assert "residudes/AGENTS.md" in text and not text.startswith("---") and len(text.encode()) < 24_000
     assert (REPO / "CLAUDE.md").read_text().strip() == "@AGENTS.md"
+    # This file is what a conversation in a dossier directory inside the checkout loads, and Claude Code's auto
+    # mode classifier reads it too. Saying flatly "do not run `residudes approve` or `residudes resolve`" made the
+    # refusal of H2380's mandated resolve the right answer to what both had been told.
+    assert "residudes automate" in text and "mandate" in text
+    rule = next(ln for ln in text.splitlines() if "residudes resolve" in ln)
+    assert "Do not" not in rule and "Never" not in rule
 
 
 def test_modeller_script_writes_a_multichain_pir():
