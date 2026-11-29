@@ -107,6 +107,25 @@ def test_auto_goes_on_when_one_ask_was_refused_by_the_model_s_safeguards():
     assert auto.flagged("● Picking up where that stopped\n❯") == ""
 
 
+def test_auto_counts_every_way_the_agent_records_something():
+    """The no-progress guard read the dossier log, which `evidence`, `decide`, `slate --models` and `run-record` do
+    not write to: H2380 proposed two slates and recorded a decision at RESULTS_REVIEW and auto saw nothing new."""
+    from residudes import auto
+    from residudes.dossier import Dossier
+    d = Dossier(target="H2380", stage="RESULTS_REVIEW")
+    was = auto.recorded(d)
+    d.note("residudes", "auto on")                                   # auto's own notes are not the agent's work
+    assert auto.recorded(d) == was
+    d.evidence.setdefault("slate_proposal", []).append({"value": {"version": 1}})
+    assert auto.recorded(d) != was
+    was = auto.recorded(d)
+    d.decide("agent", "selection", "these five", evidence=["pool"])
+    assert auto.recorded(d) != was
+    was = auto.recorded(d)
+    d.runs.append({"job": "357283", "what": "pt2 v4 seed 1"})
+    assert auto.recorded(d) != was
+
+
 def test_auto_tells_typing_from_a_suggestion():
     """Claude Code draws its suggested prompt grey after the ❯; what a person types is in the normal colour."""
     from residudes import auto

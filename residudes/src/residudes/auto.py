@@ -321,6 +321,21 @@ def status(cfg: Config, target: str) -> str:
     return "daemon" if "all" in covered or target in covered else ""
 
 
+def recorded(d: Dossier) -> tuple:
+    """How much the agent has put in the dossier, for "did that ask get anywhere".
+
+    Counted across everything its commands write, because only some of them write to the log: `note`, a stage move,
+    a checkpoint reply and a resolution do, while `evidence`, `decide`, `slate --models` and `run-record` do not.
+    Counting the log alone therefore read two slate proposals and a decision as nothing new (H2380 at
+    RESULTS_REVIEW, 20:35 and 20:38), and the run was five asks from being stopped as stuck in the middle of
+    producing one. Auto's own notes are actor `residudes` and never count as the agent's progress.
+    """
+    return (sum(1 for x in d.log if x["actor"] not in ("residudes",)),
+            sum(len(v) for v in d.evidence.values() if isinstance(v, list)),
+            len(d.decisions), len(d.runs), len(d.approvals),
+            sum(len(c.get("thread", [])) for c in d.checkpoints))
+
+
 def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, max_idle: int = MAX_IDLE,
           max_asks: int = MAX_ASKS) -> int:
     """The driver's loop (`residudes chat T --drive`, started by `start`)."""
@@ -340,10 +355,10 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
     log(f"driving (pid {os.getpid()}, quiet {quiet:.0f} s)")
     time.sleep(2)                                         # let `start` write the record this process checks
     st = running(cfg, target) or {}
-    asked_at, entries, idle, asks, missing, said = st.get("asked"), None, 0, 0, 0, ""
+    asked_at, mark, idle, asks, missing, said = st.get("asked"), None, 0, 0, 0, ""
     refusal = ""
     if asked_at:
-        entries, asks = len(Dossier.load(cfg.targets_dir, target).log), 1
+        mark, asks = recorded(Dossier.load(cfg.targets_dir, target)), 1
     while True:
         st = running(cfg, target)
         if not st or int(st["pid"]) != os.getpid():
@@ -376,13 +391,13 @@ def drive(cfg: Config, target: str, quiet: float = QUIET, poll: float = POLL, ma
         if what == "done":
             return finish(why, refusal)
         if what == "ask":
-            mine = sum(1 for x in d.log[entries or 0:] if x["actor"] not in ("residudes",)) if entries is not None else 1
-            idle = idle + 1 if asked_at == d.stage and not mine else 0
+            now_rec = recorded(d)
+            idle = idle + 1 if asked_at == d.stage and mark is not None and now_rec == mark else 0
             if idle >= max_idle or asks >= max_asks:
                 return finish(f"stuck at {d.stage}: {asks} asks there, the last {idle} with nothing new recorded",
                               refusal)
             chat.send(target, why)
-            asked_at, entries, asks = d.stage, len(d.log), asks + 1
+            asked_at, mark, asks = d.stage, now_rec, asks + 1
             log(f"asked for the next step at {d.stage}")
             said = ""
         elif why != said:                                 # log a change of reason, not every poll
