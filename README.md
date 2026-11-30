@@ -2,16 +2,17 @@
 
 <img src="mascot/logo/logo_256.png" align="right" width="200" alt="the RESIDUDES mascot: an otter in a miner's helmet, lantern raised, waving">
 
-**First of all groups in three CASP17 sections** — non-immune protein complexes (1st of 86), protein–nucleic acid
-complexes (1st of 62), accuracy estimation on those complexes (1st of 14) — and second of 42 in the
-pharmaceutical ligand section. [The rankings in full, at the Prediction Center](https://predictioncenter.org/casp17/).
-
-[![five CASP17 assessment sections as columns of bars, one bar per group, climbing to the leading group; our bar is orange and the tallest in three of them](docs/figures/casp17_ranking.png)](docs/figures/casp17_ranking.svg)
-
 Protein structure prediction software used by the DeepFold team in CASP17 (group 077). The repository contains
 three components: an agent that carries a target from its sequence to a slate of five submitted models, halting at
 the points where a human decision is required; a prediction toolkit; and a quality-assessment stack for ranking
 the resulting models.
+
+[![five CASP17 assessment sections as columns of bars, one bar per group, climbing to the leading group; our bar is orange and the tallest in three of them](docs/figures/casp17_ranking.png)](docs/figures/casp17_ranking.svg)
+
+**How it did.** First of all groups in three CASP17 sections — non-immune protein complexes (1st of 86),
+protein–nucleic acid complexes (1st of 62), accuracy estimation on those complexes (1st of 14) — and second of 42
+in the pharmaceutical ligand section.
+[The rankings in full, at the Prediction Center](https://predictioncenter.org/casp17/).
 
 | Component | Description |
 |---|---|
