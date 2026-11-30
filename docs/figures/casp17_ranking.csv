@@ -1,0 +1,374 @@
+view,fetched,formula,rank,group,code,server,score,count
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),1,RESIDUDES,634,0,12.664,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),2,RESIDUDES-X,077,1,11.607,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),3,Yang-Server,170,1,11.596,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),4,Yang,137,0,11.533,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),5,ITFold,475,0,11.181,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),6,ITFold-server,558,1,10.906,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),7,Yang-Multimer,597,1,10.853,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),8,kozakovvajda,231,0,10.586,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),9,Venclovas,613,0,9.352,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),10,ClusPro,658,0,9.058,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),11,Zheng,024,0,8.242,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),12,WUYUN,603,0,7.409,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),13,CSSB-Human,653,0,6.718,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),14,Zheng-ICFold-exp,576,0,6.595,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),15,Zheng-Prot-exp,691,0,6.362,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),16,MULTICOM_AI,403,1,5.917,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),17,mttsukuba,680,0,5.883,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),18,MULTICOM_Ligand,531,1,5.679,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),19,Zheng-ICFold,557,1,5.632,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),20,MULTICOM_Agent,755,1,5.559,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),21,Zheng-Server,697,1,5.264,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),22,MULTICOM,260,0,5.264,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),23,MULTICOM_ML,078,1,5.11,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),24,Bhattacharya-Server,521,1,5.06,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),25,CSSB-Exp1,892,0,4.842,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),26,MULTICOM_human,028,0,4.726,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),27,WServer,522,1,4.182,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),28,camel2000,633,0,4.002,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),29,DeepRetrieval,367,0,3.361,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),30,Zheng-Prot,509,1,3.236,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),31,luoshu_server,468,1,1.403,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),32,BIND,010,0,1.375,19
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),33,CoDock,566,0,0.843,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),34,McGuffin,307,0,0.795,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),35,bianque,439,1,0.152,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),36,Vakser-Kundrotas,543,0,-0.165,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),37,Bhattacharya,694,0,-0.621,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),38,nanobot,261,0,-0.799,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),39,GuijunLab-Complex,034,1,-0.847,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),40,MultiFOLD3,356,1,-1.194,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),41,KiharaLab_Server,355,1,-1.237,20
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),42,luoshu,580,0,-1.696,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),43,BIND_free,774,0,-1.874,19
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),44,PEZYFoldings,808,0,-2.549,17
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),45,HarinaFold,578,0,-3.221,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),46,CSSB-Agent,135,0,-3.539,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),47,CSSB-Server,315,1,-4.037,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),48,GuijunLab-Dynamic,585,1,-4.061,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),49,GuijunLab-QA,161,1,-4.735,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),50,KiharaLab,350,0,-5.504,19
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),51,falconx,604,0,-5.81,20
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),52,Wallner,622,0,-6.489,19
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),53,Hanjari,840,0,-7.299,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),54,BASELINE,650,0,-7.328,20
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),55,elofsson,663,0,-8.024,19
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),56,GuijunLab-IC,272,1,-8.231,20
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),57,Bryant,673,0,-8.846,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),58,Zou,588,0,-9.897,15
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),59,falcon2,591,1,-12.056,17
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),60,Karaca,092,0,-13.119,13
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),61,Pierce,875,0,-13.807,12
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),62,ITx-human,234,0,-13.937,13
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),63,DELCLAB,131,0,-15.492,17
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),64,Shen,347,0,-16.192,13
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),65,ITx,737,1,-16.64,12
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),66,GuijunLab-Human,296,0,-16.648,18
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),67,AlphaMembrane,552,1,-17.224,13
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),68,BASELINE2,271,0,-19.461,16
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),69,MIALAB,499,0,-22.191,14
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),70,Huang-HUST,806,0,-22.326,14
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),71,Fernandez-Recio,244,0,-23.387,12
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),72,LCBio,198,0,-24.519,17
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),73,gitam,616,0,-25.097,16
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),74,MIALAB_multimer,204,0,-26.427,12
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),75,CSSB_Exp2,485,0,-26.639,21
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),76,Jantra,059,0,-26.876,11
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),77,F8N,286,0,-27.077,8
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),78,grudinin,646,0,-32.269,15
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),79,DaZhiZhou,276,0,-34.546,5
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),80,CNUMS_YJ,529,0,-35.129,6
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),81,SystemsCBLab,426,0,-35.758,8
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),82,DeepAssembly,656,0,-37.912,6
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),83,mllab_hyu,379,0,-39.917,11
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),84,NRC,449,0,-40.013,12
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),85,AELUMINA,046,0,-40.841,13
+nonimmune,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),86,Hans-Made,017,1,-41.746,7
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),1,RESIDUDES-X,077,1,14.015,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),2,Yang-Server,170,1,11.952,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),3,Yang-Multimer,597,1,10.71,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),4,ITFold-server,558,1,10.106,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),5,Zheng-ICFold,557,1,5.378,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),6,MULTICOM_Ligand,531,1,4.326,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),7,Zheng-Server,697,1,4.087,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),8,Bhattacharya-Server,521,1,4.082,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),9,MULTICOM_Agent,755,1,4.064,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),10,MULTICOM_AI,403,1,3.801,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),11,WServer,522,1,3.77,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),12,MULTICOM_ML,078,1,3.066,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),13,Zheng-Prot,509,1,3.032,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),14,KiharaLab_Server,355,1,-4.441,23
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),15,luoshu_server,468,1,-5.2,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),16,MultiFOLD3,356,1,-6.156,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),17,GuijunLab-Complex,034,1,-7.669,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),18,bianque,439,1,-8.116,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),19,CSSB-Server,315,1,-9.573,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),20,GuijunLab-QA,161,1,-10.661,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),21,GuijunLab-Dynamic,585,1,-11.663,24
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),22,GuijunLab-IC,272,1,-16.383,23
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),23,falcon2,591,1,-19.662,20
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),24,ITx,737,1,-22.896,12
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),25,AlphaMembrane,552,1,-24.269,15
+nonimmune_server,2026-11-30,1/6 * ( Z-score(ICS) + Z-score(IPS) + Z-score(QSbest) + Z-score(DockQ_wave) + Z-score(LDDT) + Z-score(TM) ),26,Hans-Made,017,1,-47.716,8
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],1,RESIDUDES-X,077,1,6.507,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],2,RESIDUDES,634,0,6.396,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],3,RNA_Dojo,512,0,4.054,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],4,DASLAB_AI_HHMI,820,0,3.842,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],5,deltafold,269,0,3.216,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],6,Zheng-RNA,738,1,2.914,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],7,ITFold,475,0,2.824,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],8,ITFold-server,558,1,2.824,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],9,Vfold,213,0,2.465,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],10,CSSB-Human,653,0,2.268,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],11,Zheng-RNA-exp,525,0,2.087,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],12,KiharaLab,350,0,1.92,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],13,CSSB-Exp1,892,0,1.88,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],14,DASLAB_AI_HHMI_SRV,859,1,1.869,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],15,Zheng-Server,697,1,1.811,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],16,Zheng,024,0,1.607,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],17,WUYUN,603,0,1.597,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],18,WServer,522,1,1.524,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],19,DASLAB_HHMI_PROTENX1,770,1,1.415,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],20,luoshu,580,0,1.3,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],21,camel2000,633,0,1.284,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],22,mttsukuba,680,0,1.219,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],23,BASELINE,650,0,1.211,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],24,CoDock,566,0,0.907,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],25,nanobot,261,0,0.733,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],26,bianque,439,1,0.378,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],27,3333,888,0,0.335,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],28,MULTICOM,260,0,0.306,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],29,MULTICOM_Ligand,531,1,0.225,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],30,Venclovas,613,0,0.067,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],31,falconx,604,0,0.046,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],32,falcon2,591,1,0.046,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],33,CSSB-Agent,135,0,-0.02,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],34,GuijunLab-Dynamic,585,1,-0.043,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],35,GuijunLab-Complex,034,1,-0.043,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],36,CSSB-Server,315,1,-0.1,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],37,GuijunLab-QA,161,1,-0.135,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],38,MULTICOM_human,028,0,-0.194,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],39,GuijunLab-Human,296,0,-0.195,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],40,HarinaFold,578,0,-0.276,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],41,MULTICOM_ML,078,1,-0.374,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],42,MULTICOM_AI,403,1,-0.393,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],43,RNArefine,280,0,-0.411,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],44,luoshu_server,468,1,-0.453,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],45,RNArefine-Server,033,1,-0.541,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],46,MULTICOM_Agent,755,1,-0.706,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],47,GuijunLab-IC,272,1,-0.819,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],48,DeepRetrieval,367,0,-0.857,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],49,Yang-Server,170,1,-0.882,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],50,Yang-Multimer,597,1,-0.882,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],51,BASELINE2,271,0,-1.195,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],52,LaRNAl-Human,498,0,-1.254,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],53,DASLAB_HHMI_BASE,488,1,-1.745,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],54,I-TASSER-RNA-server,872,1,-1.978,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],55,CSSB_Exp2,485,0,-2.005,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],56,Hanjari,840,0,-2.104,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],57,LCBio,198,0,-2.541,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],58,AlphaMembrane,552,1,-2.807,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],59,BRIQX_server,494,1,-3.027,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],60,Bhattacharya,694,0,-4.008,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],61,Bhattacharya-Server,521,1,-4.008,5
+hybrid,2026-11-30,0.3*[0.4*Z(LDDT) + 0.3*Z(TM) + 0.3*Z(GDT_TS)] + 0.7*[1/3*Z(ICS) + 1/3*Z(IPS) + 1/3*Z(iLDDT)],62,ymuroya47,893,0,-4.929,5
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),1,kozakovvajda,231,0,22.059,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),2,WServer,522,1,20.539,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),3,Zheng-Server,697,1,19.853,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),4,Zheng-Prot,509,1,19.748,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),5,Zheng-ICFold,557,1,19.046,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),6,Yang-Server,170,1,18.251,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),7,WUYUN,603,0,18.133,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),8,Zheng,024,0,17.283,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),9,Zheng-ICFold-exp,576,0,16.71,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),10,Zheng-Prot-exp,691,0,16.705,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),11,CSSB-Human,653,0,16.354,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),12,mttsukuba,680,0,15.787,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),13,ClusPro,658,0,15.709,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),14,CSSB-Exp1,892,0,13.24,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),15,MULTICOM_AI,403,1,12.125,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),16,MULTICOM_Agent,755,1,12.018,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),17,Yang,137,0,11.998,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),18,RESIDUDES-X,077,1,11.993,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),19,MULTICOM_ML,078,1,11.892,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),20,MULTICOM,260,0,11.562,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),21,ITFold-server,558,1,11.232,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),22,DeepRetrieval,367,0,10.716,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),23,ITFold,475,0,10.338,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),24,Yang-Multimer,597,1,9.633,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),25,MULTICOM_human,028,0,9.536,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),26,MULTICOM_Ligand,531,1,7.642,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),27,GuijunLab-QA,161,1,7.559,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),28,nanobot,261,0,7.287,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),29,PEZYFoldings,808,0,6.758,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),30,Bhattacharya,694,0,6.747,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),31,Wallner,622,0,6.063,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),32,F8N,286,0,5.951,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),33,Zou,588,0,5.69,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),34,Bhattacharya-Server,521,1,5.081,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),35,RESIDUDES,634,0,3.92,37
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),36,Pierce,875,0,3.86,38
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),37,BIND_free,774,0,2.97,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),38,Venclovas,613,0,2.568,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),39,HUJI-BIO3D,394,0,1.407,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),40,luoshu,580,0,1.293,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),41,Karaca,092,0,0.939,38
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),42,luoshu_server,468,1,0.512,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),43,CoDock,566,0,-0.239,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),44,bianque,439,1,-0.285,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),45,KiharaLab,350,0,-0.576,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),46,GuijunLab-Dynamic,585,1,-1.659,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),47,GuijunLab-Complex,034,1,-1.918,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),48,GuijunLab-IC,272,1,-2.002,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),49,HarinaFold,578,0,-2.806,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),50,falcon2,591,1,-3.375,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),51,camel2000,633,0,-4.03,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),52,McGuffin,307,0,-4.609,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),53,falconx,604,0,-4.789,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),54,DaZhiZhou,276,0,-4.944,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),55,BIND,010,0,-5.283,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),56,BASELINE,650,0,-5.495,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),57,ohuelab,611,0,-6.352,37
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),58,elofsson,663,0,-8.252,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),59,KiharaLab_Server,355,1,-8.443,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),60,Vakser-Kundrotas,543,0,-10.374,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),61,GuijunLab-Human,296,0,-10.628,36
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),62,MultiFOLD3,356,1,-11.108,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),63,Hanjari,840,0,-11.199,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),64,Fernandez-Recio,244,0,-11.587,38
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),65,Shen,347,0,-11.616,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),66,Bryant,673,0,-12.04,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),67,CSSB-Server,315,1,-13.933,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),68,CSSB-Agent,135,0,-16.923,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),69,3BIOBXL,577,0,-18.984,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),70,DELCLAB,131,0,-19.284,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),71,Jantra,059,0,-19.641,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),72,Huang-HUST,806,0,-20.315,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),73,LCBio,198,0,-21.685,40
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),74,gitam,616,0,-22.847,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),75,CSSB_Exp2,485,0,-26.867,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),76,BASELINE2,271,0,-27.936,41
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),77,AlphaMembrane,552,1,-28.046,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),78,DeepAssembly,656,0,-28.202,38
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),79,CNUMS_YJ,529,0,-28.838,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),80,MIALAB_multimer,204,0,-33.229,32
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),81,MIALAB,499,0,-43.514,25
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),82,RenTeam,838,0,-50.783,33
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),83,NRC,449,0,-53.516,39
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),84,AELUMINA,046,0,-55.91,32
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),85,mllab_hyu,379,0,-62.889,24
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),86,grudinin,646,0,-68.386,10
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),87,Hans-Made,017,1,-69.439,25
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),88,D5-MRF-WaveField,257,0,-69.748,22
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),89,DONSystems,684,0,-70.002,20
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),90,AngstromMan,883,0,-70.028,8
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),91,IndianaJones,551,0,-70.056,10
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),92,SystemsCBLab,426,0,-70.584,10
+immune,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),93,Team_OK_Tokyo,393,0,-71.724,5
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),1,WServer,522,1,23.327,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),2,Zheng-Server,697,1,22.912,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),3,Zheng-Prot,509,1,22.834,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),4,Yang-Server,170,1,22.696,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),5,Zheng-ICFold,557,1,21.681,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),6,RESIDUDES-X,077,1,13.832,40
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),7,MULTICOM_Agent,755,1,13.56,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),8,MULTICOM_ML,078,1,13.307,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),9,MULTICOM_AI,403,1,13.245,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),10,ITFold-server,558,1,12.831,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),11,Yang-Multimer,597,1,12.505,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),12,GuijunLab-QA,161,1,8.561,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),13,MULTICOM_Ligand,531,1,7.708,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),14,Bhattacharya-Server,521,1,7.066,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),15,GuijunLab-IC,272,1,3.265,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),16,GuijunLab-Dynamic,585,1,2.219,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),17,luoshu_server,468,1,2.016,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),18,GuijunLab-Complex,034,1,1.639,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),19,bianque,439,1,1.505,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),20,falcon2,591,1,-1.984,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),21,KiharaLab_Server,355,1,-8.756,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),22,MultiFOLD3,356,1,-11.829,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),23,CSSB-Server,315,1,-15.638,41
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),24,AlphaMembrane,552,1,-25.675,39
+immune_server_best,2026-11-30,0.3*[Z(epitope interface DockQ) + Z(epitope recall) + Z(epitope centroid offset inversed )] + 0.1*Z(lDDT),25,Hans-Made,017,1,-45.609,25
+ligands_pharma,2026-11-30,,1,LSBI_KUCM,759,0,1.033,109
+ligands_pharma,2026-11-30,,2,RESIDUDES-X,077,1,1.015,109
+ligands_pharma,2026-11-30,,3,SNU-CHEM,768,0,1.011,109
+ligands_pharma,2026-11-30,,4,zax,305,0,0.985,109
+ligands_pharma,2026-11-30,,5,nanobot,261,0,0.968,109
+ligands_pharma,2026-11-30,,6,MULTICOM_Ligand,531,1,0.959,109
+ligands_pharma,2026-11-30,,7,eightmm,172,0,0.956,109
+ligands_pharma,2026-11-30,,8,CoDock,566,0,0.936,109
+ligands_pharma,2026-11-30,,9,Zou,588,0,0.926,109
+ligands_pharma,2026-11-30,,10,luoshu_server,468,1,0.924,109
+ligands_pharma,2026-11-30,,11,ClusPro,658,0,0.924,109
+ligands_pharma,2026-11-30,,12,luoshu,580,0,0.918,109
+ligands_pharma,2026-11-30,,13,AlphaMembrane,552,1,0.907,109
+ligands_pharma,2026-11-30,,14,kozakovvajda,231,0,0.907,109
+ligands_pharma,2026-11-30,,15,LCDD,129,0,0.904,109
+ligands_pharma,2026-11-30,,16,camel2000,633,0,0.897,109
+ligands_pharma,2026-11-30,,17,bianque,439,1,0.881,109
+ligands_pharma,2026-11-30,,18,mttsukuba,680,0,0.875,109
+ligands_pharma,2026-11-30,,19,MULTICOM_AI,403,1,0.871,109
+ligands_pharma,2026-11-30,,20,MULTICOM,260,0,0.854,109
+ligands_pharma,2026-11-30,,21,LCBio,198,0,0.854,109
+ligands_pharma,2026-11-30,,22,Venclovas,613,0,0.849,109
+ligands_pharma,2026-11-30,,23,Zheng-Server,697,1,0.842,109
+ligands_pharma,2026-11-30,,24,HarinaFold,578,0,0.817,109
+ligands_pharma,2026-11-30,,25,KiharaLab,350,0,0.813,109
+ligands_pharma,2026-11-30,,26,WServer,522,1,0.796,109
+ligands_pharma,2026-11-30,,27,WUYUN,603,0,0.796,109
+ligands_pharma,2026-11-30,,28,Zou_frag,458,0,0.785,109
+ligands_pharma,2026-11-30,,29,MULTICOM_human,028,0,0.77,109
+ligands_pharma,2026-11-30,,30,Zheng-LIG,877,1,0.765,109
+ligands_pharma,2026-11-30,,31,Zheng-LIG-exp,791,0,0.759,109
+ligands_pharma,2026-11-30,,32,Zheng,024,0,0.747,109
+ligands_pharma,2026-11-30,,33,MULTICOM_Agent,755,1,0.703,109
+ligands_pharma,2026-11-30,,34,MULTICOM_ML,078,1,0.684,109
+ligands_pharma,2026-11-30,,35,Bryant,673,0,0.612,109
+ligands_pharma,2026-11-30,,36,Yang,137,0,0.596,109
+ligands_pharma,2026-11-30,,37,SystemsCBLab,426,0,0.544,109
+ligands_pharma,2026-11-30,,38,PEZYFoldings,808,0,0.496,109
+ligands_pharma,2026-11-30,,39,NRC,449,0,0.119,109
+ligands_pharma,2026-11-30,,40,haiping,223,0,0.04,109
+ligands_pharma,2026-11-30,,41,SRD-Protein,148,0,0.023,109
+ligands_pharma,2026-11-30,,42,IPM_Master_Core,157,0,0.0,109
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",1,WServer,522,1,622.027,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",2,Zheng-Server,697,1,618.193,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",3,GuijunLab-QA,161,1,394.458,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",4,RESIDUDES-X,077,1,384.58,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",5,ModFOLDdock3,839,1,382.685,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",6,GuijunLab-Human,296,0,381.485,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",7,GuijunLab-Complex,034,1,378.522,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",8,GuijunLab-IC,272,1,375.121,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",9,ModFOLDdock3R,857,1,358.437,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",10,GuijunLab-Dynamic,585,1,350.818,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",11,ModFOLDdock3S,023,1,345.76,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",12,MULTICOM_ML,078,1,334.78,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",13,ModFOLDdock3SR,541,1,303.344,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",14,VRMRMTT,319,0,213.557,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",15,MULTICOM_Ligand,531,1,192.282,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",16,SHORTLE,630,0,180.269,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",17,MULTICOM_Agent,755,1,176.577,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",18,MULTICOM_AI,403,1,170.508,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",19,VRMRMTTS,192,1,136.219,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",20,Hurricane-C,886,1,117.547,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",21,Hurricane-S3,797,1,74.863,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",22,Hurricane-S2,732,1,53.946,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",23,contrastQA,649,1,41.566,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",24,Hurricane-S1,392,1,31.703,59
+ema_proteins,2026-11-30,"Total Score = SCORE (global) + QSCORE (interfaces) SCORE = RS(Oligo-GDTTS) + RS(TM-score); QSCORE = RS(QS-best) + RS(DockQ); RS(r) = ∑ targets [z(G) + z(R) + z(L)] G Gini correlation with the reference value R ROC AUC for separating good from bad models (good: reference value ≥ 0.5; DockQ ≥ 0.23) L loss: the best reference value in the pool minus that of the model the group ranked first Each score is converted to a z-score per target over the groups (two passes, negative z set to 0, a target not entered counts 0).",25,Ham_dynamic,201,1,29.077,59
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),1,RESIDUDES-X,077,1,5.093,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),2,GuijunLab-QA,161,1,0.156,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),3,GuijunLab-IC,272,1,-0.342,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),4,GuijunLab-Human,296,0,-0.342,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),5,GuijunLab-Dynamic,585,1,-0.446,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),6,GuijunLab-Complex,034,1,-0.446,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),7,VRMRMTT,319,0,-0.532,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),8,Zheng-Server,697,1,-1.668,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),9,WServer,522,1,-1.734,4
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),10,VRMRMTTS,192,1,-2.116,3
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),11,Ham_dynamic,201,1,-4.392,2
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),12,contrastQA,649,1,-6.187,1
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),13,Hurricane-S1,392,1,-6.723,1
+ema_hybrids,2026-11-30,FS = 0.3 × (0.3 × loss_tm_score + 0.3 × loss_gdt_ts + 0.4 × loss_lddt ) + 0.7 × (⅓ × loss_ics + ⅓ × loss_ips + ⅓ × loss_ilddt ),14,Hurricane-S2,732,1,-7.211,1

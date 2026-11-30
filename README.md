@@ -7,6 +7,11 @@ three components: an agent that carries a target from its sequence to a slate of
 the points where a human decision is required; a prediction toolkit; and a quality-assessment stack for ranking
 the resulting models.
 
+**In the CASP17 assessment the team was ranked first of all groups in three sections** — non-immune protein
+complexes (1st of 86 groups), protein–nucleic acid complexes (1st of 62), and accuracy estimation on those
+complexes (1st of 14) — and second of 42 in the pharmaceutical ligand section
+([the rankings in full](#casp17-results)).
+
 | Component | Description |
 |---|---|
 | [`residudes/`](residudes/) | campaign agent: target analysis, input construction, structural gates, slate assembly, and two human checkpoints |
@@ -22,6 +27,34 @@ behind the CASP17 entry, and the inputs that generated them, can be examined ind
 **The three components applied to one target.** The agent's stages are shown along the top, with the two
 human checkpoints in orange. Below, a sequence is expanded into a pool of predictions, and the pool is reduced to a
 ranked selection. All steps after slate assembly require human action.
+
+## CASP17 results
+
+**Three sections first of all groups.** Each column below is one assessed section, with every group that entered
+it — one bar each, by that section's own assessors' formula, climbing to the best of them. Ours is orange.
+
+[![five CASP17 assessment sections as columns of bars, one bar per group, climbing to the leading group; our bar is orange and the tallest in three of them](docs/figures/casp17_ranking.png)](docs/figures/casp17_ranking.svg)
+
+| Assessment category | Section | Rank |
+|---|---|---|
+| Protein–protein complexes | Non-immune complexes | **1st of 86 groups** |
+| Protein–nucleic acid complexes | Hybrid (M) targets | **1st of 62** |
+| Accuracy estimation (EMA) | Protein–nucleic acid complexes | **1st of 14** |
+| Protein–ligand complexes | Pharmaceutical targets | **2nd of 42** |
+| Accuracy estimation (EMA) | Protein complexes | **4th of 25** |
+
+Two entries carry these: **RESIDUDES** (human, group 634) and **RESIDUDES-X** (server, group 077). In both complex
+sections they took first and second place; among server groups alone, RESIDUDES-X is first of the 26 on non-immune
+complexes as well. The numbers are the Prediction Center's own, read from the leaderboards under the assessors'
+formula; [`docs/figures/casp17_ranking.py`](docs/figures/casp17_ranking.py) `--fetch` re-reads them into
+[`casp17_ranking.csv`](docs/figures/casp17_ranking.csv) and redraws the figure.
+
+The three structure-prediction placings came from slates assembled by the agent in [`residudes/`](residudes/) out
+of pools predicted by [`residudes-engine/`](residudes-engine/) and ranked with
+[`residudes-qa/`](residudes-qa/); the two accuracy-estimation placings are that same scoring stack applied to the
+field's models rather than to our own. What the selection did per target, including the targets where it cost
+accuracy, is in [`residudes/docs/casp17_cases.md`](residudes/docs/casp17_cases.md), and the pool it chose from is
+released as [residudes-decoy](https://residudes-decoy.deepfold.org).
 
 ## Installation
 
