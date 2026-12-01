@@ -181,6 +181,9 @@ def main() -> int:
     # speed-up over PyTorch, same input
     base = df[(df.backend == "torch") & (df.status == "ok") & df.forward_s.notna()].set_index(["target", "sto", "model"]).forward_s
     sp = df[df.backend.isin(["trt", "jax"]) & (df.status == "ok") & df.forward_s.notna()].copy()
+    # AlphaFold 3's JAX column is DeepMind's published model - the implementation every other column is
+    # measured against - so it carries no speed-up; its raw timings stay in the details table.
+    sp = sp[~((sp.model == "af3") & (sp.backend == "jax"))]
     sp["speedup"] = [base.get((t, s, m), float("nan")) / f for t, s, m, f in zip(sp.target, sp.sto, sp.model, sp.forward_s)]
     sp = sp[sp.speedup.notna()]
     hyb_sp = None

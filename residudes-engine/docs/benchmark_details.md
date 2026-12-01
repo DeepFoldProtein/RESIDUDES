@@ -37,7 +37,7 @@ Two series are listed: **v1** is the first full matrix (2026-11-02, the code as 
 | Protenix v2 | 1.96× | 1.57× | 8 |
 | OpenFold 3 | 2.11× | 1.80× | 8 |
 | Boltz-2 | 1.70× | 1.16× | 8 |
-| AlphaFold 3 | 1.33× | 1.46× | 8 |
+| AlphaFold 3 | 1.33× | – | 8 |
 
 Forward-time gain of the optimised code (v2) over the first matrix (v1), same input and backend:
 

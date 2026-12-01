@@ -301,6 +301,9 @@ def write_summary(rows: list[dict], figs: dict[str, Path]) -> Path:
     n_ok = sum(r["status"] == "ok" for r in rows)
     sizes = sorted({r["tokens"] for r in rows})
     sp = {(m, b): _median_max(_speedups(prow, base, m, b)) for m in MODELS for b in ("trt", "jax")}
+    # AlphaFold 3's JAX column is DeepMind's published model - the implementation every other column is
+# measured against - so there is no speed-up to report for it. Its raw timings stay in the details table.
+    sp[("af3", "jax")] = None
     # the README figures (docs/figures/make_figures.py) read the medians from here
     (DOCS / "speedup_summary.json").write_text(json.dumps({
         "gpu": gpu_short, "inputs": len(sizes), "tokens": [sizes[0], sizes[-1]],

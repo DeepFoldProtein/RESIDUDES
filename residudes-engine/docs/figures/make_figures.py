@@ -345,7 +345,7 @@ def speedups() -> tuple[dict, dict]:
         names = {"pt2": "Protenix v2", "of3": "OpenFold 3", "bt2": "Boltz-2", "af3": "AlphaFold 3"}
         return {names.get(k, k): v for k, v in d["models"].items()}, d
     fallback = {"Protenix v2": {"trt": (1.96, 2.51), "jax": (1.57, 2.17)}, "OpenFold 3": {"trt": (2.11, 2.70), "jax": (1.80, 2.33)},
-                "Boltz-2": {"trt": (1.70, 2.07), "jax": (1.16, 1.18)}, "AlphaFold 3": {"trt": (1.33, 1.64), "jax": (1.46, 2.13)}}
+                "Boltz-2": {"trt": (1.70, 2.07), "jax": (1.16, 1.18)}, "AlphaFold 3": {"trt": (1.33, 1.64), "jax": None}}
     return fallback, {"gpu": "RTX PRO 6000 Blackwell", "inputs": 8, "tokens": [36, 2004]}
 
 
@@ -393,7 +393,9 @@ def fig_overview():
         s.circle(840, yy, 12, fill="white", stroke=rail, sw=5)
         s.text(840, yy - 24, name, size=22, weight="bold", fill=ink, anchor="middle")
         if name in sp:
-            cells = [(0, TRT, f"{sp[name]['trt'][0]:.2f}×"), (1, JAX, f"{sp[name]['jax'][0]:.2f}×"), (2, TORCH, "1×")]
+            cells = [(0, TRT, f"{sp[name]['trt'][0]:.2f}×"), (2, TORCH, "1×")]
+            if sp[name].get("jax"):          # AlphaFold 3: its JAX column is the baseline, not a speed-up
+                cells.insert(1, (1, JAX, f"{sp[name]['jax'][0]:.2f}×"))
         else:
             cells = [(2, TORCH, "1×")]       # ESMFold2: nothing to compare, it has the one backend
         for j, col, lab in cells:
@@ -434,6 +436,8 @@ def fig_speed():
         yy = gy + i * rh
         s.text(gx - 28, yy + rh / 2 + 9, m, size=26, weight="bold", fill=ink, anchor="end")
         for j, (lab, col, key) in enumerate(cols):
+            if key is not None and not sp[m].get(key):
+                continue                     # no speed-up for this model on this backend (see speedup_summary.json)
             v = 1.0 if key is None else sp[m][key][0]
             t = max(0.0, min(1.0, (v - 1.0) / 1.2))
             fill = "#f2f2f2" if key is None else mix(col, 0.12 + 0.88 * t)
@@ -444,7 +448,7 @@ def fig_speed():
     s.text(60, gy + 4 * rh + 50, f"forward pass, median over {facts['inputs']} CASP17 inputs of {facts['tokens'][0]} to "
            f"{facts['tokens'][1]} tokens on one {facts['gpu'].replace(' Blackwell', '')}; same input, weights and seed",
            size=20, fill=grey)
-    s.text(60, gy + 4 * rh + 80, "AlphaFold 3's PyTorch column is the port in this repository; its JAX column is DeepMind's model",
+    s.text(60, gy + 4 * rh + 80, "AlphaFold 3's PyTorch column is the port in this repository, built from DeepMind's JAX model: no JAX speed-up to report",
            size=20, fill=grey)
     s.line(60, H - 70, W - 60, H - 70, stroke=rule, sw=1.5)
     s.text(60, H - 30, "seed_<N>/sample_<i>/model.cif · summary.json · arrays/", size=20, fill=ink, font=MONO)
